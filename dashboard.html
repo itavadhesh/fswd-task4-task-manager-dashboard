@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Task Manager Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Task Manager Dashboard</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="contact.html">Contact</a>
+    <a href="dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<section class="features">
+  <h2>Manage Your Tasks</h2>
+
+  <input type="text" id="taskInput" placeholder="Enter new task">
+  <button onclick="addTask()">Add Task</button>
+
+  <br><br>
+  <input type="text" id="searchTask" placeholder="Search task..." onkeyup="searchTask()">
+
+  <ul id="taskList"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
